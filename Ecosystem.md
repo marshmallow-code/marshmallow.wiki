@@ -5,7 +5,7 @@
 
 ## Forms
 
-- [podhmo/marshmallow-form](https://github.com/podhmo/marshmallow-form)- 
+- [podhmo/marshmallow-form](https://github.com/podhmo/marshmallow-form)
 
 ## Framework Integration
 
