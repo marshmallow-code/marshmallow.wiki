@@ -25,4 +25,4 @@
 
 ## Recipes
 
-- [Dowwie/marshmallow_recipes](https://github.com/Dowwie/marshmallow_recipes)
+- [Dowwie/marshmallow_recipes](https://github.com/Dowwie/marshmallow_recipes) - Useful recipes
