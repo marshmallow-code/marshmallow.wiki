@@ -1,3 +1,5 @@
+A list of a few marshmallow-related repositories. Please don't hesitate to add yours here.
+
 ## Fields
 
 - [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
