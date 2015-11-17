@@ -1,7 +1,7 @@
 ## Fields
 
-- [Bachmann1234/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
-- [justanr/marshmallow-poly](https://github.com/Bachmann1234/marshmallow-polyfield) - Polymorphic field
+- [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
+- [marshmallow-polyfield](https://github.com/Bachmann1234/marshmallow-polyfield) - Polymorphic field
 
 ## Framework Integration
 
