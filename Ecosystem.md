@@ -19,10 +19,11 @@
 - [marshmallow-code/apispec](https://github.com/marshmallow-code/apispec) - Pluggable Swagger spec generator with an extension for marshmallow
 - [sloria/webargs](https://github.com/sloria/webargs) - Request argument parsing built on top of marshmallow
 
+## Recipes
+
+- [Dowwie/marshmallow_recipes](https://github.com/Dowwie/marshmallow_recipes) - Useful recipes
+
 ## Validation
 
 - [marshmallow-code/marshmallow-validators](https://github.com/marshmallow-code/marshmallow-validators) - Use 3rd-party validators (e.g. WTForms, colander) validators with marshmallow
 
-## Recipes
-
-- [Dowwie/marshmallow_recipes](https://github.com/Dowwie/marshmallow_recipes) - Useful recipes
