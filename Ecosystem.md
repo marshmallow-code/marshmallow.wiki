@@ -6,7 +6,7 @@
 ## Framework Integration
 
 - [marshmallow-code/flask-marshmallow](https://github.com/marshmallow-code/flask-marshmallow) - Flask integration
-- [tomchristie/django-rest-marshmallow](https://github.com/tomchristie/django-rest-marshmallow)
+- [tomchristie/django-rest-marshmallow](https://github.com/tomchristie/django-rest-marshmallow) - Integration with Django REST Framework
 
 ## ORM Integration
 
