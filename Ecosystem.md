@@ -1,9 +1,10 @@
 **A list of a few marshmallow-related repositories. Please don't hesitate to add yours here.**
 
-## Fields
+## Fields and Custom Schemas
 
 - [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
 - [marshmallow-polyfield](https://github.com/Bachmann1234/marshmallow-polyfield) - Polymorphic field
+- [maximkulkin/marshmallow-oneofschema](https://github.com/maximkulkin/marshmallow-oneofschema) - Multiplexes other schemas based on object type
 
 ## Forms
 
@@ -24,6 +25,10 @@
 - [marshmallow-code/marshmallow-jsonapi](https://github.com/marshmallow-code/marshmallow-jsonapi/) - JSON API 1.0 formatting
 - [marshmallow-code/apispec](https://github.com/marshmallow-code/apispec) - Pluggable Swagger spec generator with an extension for marshmallow
 - [sloria/webargs](https://github.com/sloria/webargs) - Request argument parsing built on top of marshmallow
+
+## JSON Schema
+
+- [fuhrysteve/marshmallow-jsonschema](https://github.com/fuhrysteve/marshmallow-jsonschema) - Translates marshmallow schemas into JSON Schema Draft v4 compliant JSON Schema.
 
 ## Recipes
 
