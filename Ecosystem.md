@@ -14,6 +14,7 @@
 
 - [marshmallow-code/flask-marshmallow](https://github.com/marshmallow-code/flask-marshmallow) - Flask integration
 - [tomchristie/django-rest-marshmallow](https://github.com/tomchristie/django-rest-marshmallow) - Integration with Django REST Framework
+- [hug](https://github.com/timothycrosley/hug) - hug has built-in support for Marshmallow schemas and types. Simply pass in the Marshmallow object as a type annotation and hug will enforce it.
 
 ## ORM Integration
 
