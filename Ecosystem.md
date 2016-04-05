@@ -21,6 +21,7 @@
 
 - [marshmallow-code/marshmallow-sqlalchemy](https://github.com/marshmallow-code/marshmallow-sqlalchemy) - SQLAlchemy integration
 - [touilleMan/marshmallow-mongoengine](https://github.com/touilleMan/marshmallow-mongoengine) - MongoEngine integration
+- [klen/marshmallow-peewee](https://github.com/klen/marshmallow-peewee) - Peewee integration
 
 ## HTTP APIs
 
