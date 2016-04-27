@@ -37,6 +37,10 @@
 
 - [Dowwie/marshmallow_recipes](https://github.com/Dowwie/marshmallow_recipes) - Useful recipes
 
+## Utilities
+
+- [sloria/environs](https://github.com/sloria/environs) - Parses environment variables.
+
 ## Validation
 
 - [marshmallow-code/marshmallow-validators](https://github.com/marshmallow-code/marshmallow-validators) - Use 3rd-party validators (e.g. WTForms, colander) validators with marshmallow
