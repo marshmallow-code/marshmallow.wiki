@@ -22,6 +22,7 @@
 - [marshmallow-code/marshmallow-sqlalchemy](https://github.com/marshmallow-code/marshmallow-sqlalchemy) - SQLAlchemy integration
 - [touilleMan/marshmallow-mongoengine](https://github.com/touilleMan/marshmallow-mongoengine) - MongoEngine integration
 - [klen/marshmallow-peewee](https://github.com/klen/marshmallow-peewee) - Peewee integration
+- [Scille/umongo](https://github.com/Scille/umongo) - Async/Sync MongoDB ODM based on Marshmallow
 
 ## HTTP APIs
 
