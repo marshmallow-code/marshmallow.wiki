@@ -29,6 +29,7 @@
 - [marshmallow-code/marshmallow-jsonapi](https://github.com/marshmallow-code/marshmallow-jsonapi/) - JSON API 1.0 formatting
 - [marshmallow-code/apispec](https://github.com/marshmallow-code/apispec) - Pluggable Swagger spec generator with an extension for marshmallow
 - [sloria/webargs](https://github.com/sloria/webargs) - Request argument parsing built on top of marshmallow
+- [podhmo/swagger-marshmallow-codegen](https://github.com/podhmo/swagger-marshmallow-codegen) - Generate marshmallow Schemas from swagger definition files
 
 ## JSON Schema
 
