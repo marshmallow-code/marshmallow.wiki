@@ -13,7 +13,7 @@
 ## Framework Integration
 
 - [marshmallow-code/flask-marshmallow](https://github.com/marshmallow-code/flask-marshmallow) - Flask integration
-- [tomchristie/django-rest-marshmallow](https://github.com/tomchristie/django-rest-marshmallow) - Integration with Django REST Framework
+- [marshmallow-code/django-rest-marshmallow](https://github.com/marshmallow-code/django-rest-marshmallow) - Integration with Django REST Framework
 - [hug](https://github.com/timothycrosley/hug) - hug has built-in support for marshmallow schemas and types. Simply pass in the marshmallow object as a type annotation and hug will enforce it.
 - [4Catalyzer/flask-resty](https://github.com/4Catalyzer/flask-resty) - Building blocks for REST APIs for Flask.
 - [morepath/more.marshmallow](https://github.com/morepath/more.marshmallow) - Marshmallow schema (de)serialization for Morepath
