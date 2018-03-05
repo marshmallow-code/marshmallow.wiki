@@ -18,6 +18,7 @@
 - [4Catalyzer/flask-resty](https://github.com/4Catalyzer/flask-resty) - Building blocks for REST APIs for Flask.
 - [morepath/more.marshmallow](https://github.com/morepath/more.marshmallow) - Marshmallow schema (de)serialization for Morepath
 - [miLibris/flask-rest-jsonapi](https://github.com/miLibris/flask-rest-jsonapi) - Flask extension to build REST APIs around JSONAPI 1.0 specification. Relies on [marshmallow-jsonapi](https://github.com/marshmallow-code/marshmallow-jsonapi) for serialization
+- [plangrid/flask-rebar](https://github.com/plangrid/flask-rebar) - Flask extension that uses Marshmallow for validation/marshaling and autogenerates Swagger/documentation.
 
 ## ORM Integration
 
