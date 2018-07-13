@@ -19,6 +19,7 @@
 - [morepath/more.marshmallow](https://github.com/morepath/more.marshmallow) - Marshmallow schema (de)serialization for Morepath
 - [miLibris/flask-rest-jsonapi](https://github.com/miLibris/flask-rest-jsonapi) - Flask extension to build REST APIs around JSONAPI 1.0 specification. Relies on [marshmallow-jsonapi](https://github.com/marshmallow-code/marshmallow-jsonapi) for serialization
 - [plangrid/flask-rebar](https://github.com/plangrid/flask-rebar) - Flask extension that uses Marshmallow for validation/marshaling and autogenerates Swagger/documentation.
+- [Nobatek/flask-rest-api](https://github.com/Nobatek/flask-rest-api) - REST API framework built upon marshmallow, webargs, and apispec.
 - [ergo/pyramid_apispec](https://github.com/ergo/pyramid_apispec) - Validate Pyramid REST API's with Marshmallow and generate OpenAPI documentation from the schemas.
 
 ## ORM Integration
