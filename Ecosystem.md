@@ -5,6 +5,8 @@
 - [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
 - [marshmallow-polyfield](https://github.com/Bachmann1234/marshmallow-polyfield) - Polymorphic field
 - [maximkulkin/marshmallow-oneofschema](https://github.com/maximkulkin/marshmallow-oneofschema) - Multiplexes other schemas based on object type
+- [justanr/marshmallow-annotations](https://github.com/justanr/marshmallow-annotations) - Generate schemas from type annotations
+
 
 ## Forms
 
