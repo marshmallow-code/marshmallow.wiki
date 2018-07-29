@@ -1,4 +1,4 @@
-Is you company or organization using marshmallow? Add it here:
+Is your company or organization using marshmallow? Add it here:
 
 * [18F](https://18f.gsa.gov/)
 * [Ansible Galaxy](https://galaxy.ansible.com)
