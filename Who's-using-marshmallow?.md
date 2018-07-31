@@ -6,6 +6,8 @@ Is your company or organization using marshmallow? Add it here:
 
 Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 
+[*Become a sponsor*](https://opencollective.com/marshmallow)
+
 ## Companies using marshmallow
 
 * [18F](https://18f.gsa.gov/)
