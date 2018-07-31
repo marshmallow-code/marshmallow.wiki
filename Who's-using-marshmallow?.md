@@ -2,7 +2,7 @@ Is your company or organization using marshmallow? Add it here:
 
 ## Sponsors
 
-[https://opencollective.com/marshmallow/sponsor/0/avatar.svg](https://opencollective.com/marshmallow/sponsor/0/website)
+![https://opencollective.com/marshmallow/sponsor/0/avatar.svg](https://opencollective.com/marshmallow/sponsor/0/website)
 
 Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 
