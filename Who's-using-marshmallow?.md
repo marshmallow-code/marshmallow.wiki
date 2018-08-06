@@ -15,6 +15,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Ansible Galaxy](https://galaxy.ansible.com)
 * [ASI Data Science](https://www.asidatascience.com/)
 * [CERN Open Data Portal](http://opendata.cern.ch/)
+* [FloydHub](https://www.floydhub.com/)
 * [Gorgias](https://gorgias.io)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
 * [Indico](https://getindico.io/)
