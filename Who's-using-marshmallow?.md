@@ -17,6 +17,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [CERN Open Data Portal](http://opendata.cern.ch/)
 * [Gorgias](https://gorgias.io)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
+* [Indico](https://getindico.io/)
 * [Infobyte](http://www.infobytesec.com/)
 * [Invenio](https://inveniosoftware.org/)
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
