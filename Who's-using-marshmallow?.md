@@ -24,5 +24,6 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
 * [Netflix](http://www.netflix.com/)
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-rest-api](https://github.com/Nobatek/flask-rest-api), a Flask extension for building APIs with marshmallow, webargs, and apispec
+* [Planixs](http://www.planixs.com/)
 * [The Raiden Network](https://raiden.network/)
 * [Zhihu](https://www.zhihu.com/)
