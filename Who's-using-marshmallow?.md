@@ -26,4 +26,5 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-rest-api](https://github.com/Nobatek/flask-rest-api), a Flask extension for building APIs with marshmallow, webargs, and apispec
 * [Planixs](http://www.planixs.com/)
 * [The Raiden Network](https://raiden.network/)
+* [Zenodo](https://www.zenodo.org/)
 * [Zhihu](https://www.zhihu.com/)
