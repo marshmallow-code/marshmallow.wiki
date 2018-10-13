@@ -22,8 +22,11 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Infobyte](http://www.infobytesec.com/)
 * [Invenio](https://inveniosoftware.org/)
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
+* [NerdWallet](https://www.nerdwallet.com/)
 * [Netflix](http://www.netflix.com/)
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-rest-api](https://github.com/Nobatek/flask-rest-api), a Flask extension for building APIs with marshmallow, webargs, and apispec
+* [NSA Cybersecurity](https://github.com/nsacyber) - Check out the [WALKOFF](https://github.com/nsacyber/WALKOFF) automation framework
+* [Origin Protocol](https://www.originprotocol.com/en#)
 * [Planixs](http://www.planixs.com/)
 * [The Raiden Network](https://raiden.network/)
 * [Zenodo](https://www.zenodo.org/)
