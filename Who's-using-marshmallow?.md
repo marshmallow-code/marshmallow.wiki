@@ -27,6 +27,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-rest-api](https://github.com/Nobatek/flask-rest-api), a Flask extension for building APIs with marshmallow, webargs, and apispec
 * [NSA Cybersecurity](https://github.com/nsacyber) - Check out the [WALKOFF](https://github.com/nsacyber/WALKOFF) automation framework
 * [Origin Protocol](https://www.originprotocol.com/en#)
+* [PlanGrid](https://www.plangrid.com/)
 * [Planixs](http://www.planixs.com/)
 * [The Raiden Network](https://raiden.network/)
 * [Zenodo](https://www.zenodo.org/)
