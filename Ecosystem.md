@@ -55,3 +55,6 @@
 
 - [marshmallow-code/marshmallow-validators](https://github.com/marshmallow-code/marshmallow-validators) - Use 3rd-party validators (e.g. WTForms, colander) validators with marshmallow
 
+## Data Classes
+
+- [lidatong/dataclasses-json](https://github.com/lidatong/dataclasses-json) - Autogenerate marshmallow schemas for Python [dataclasses](https://docs.python.org/3/library/dataclasses.html)
