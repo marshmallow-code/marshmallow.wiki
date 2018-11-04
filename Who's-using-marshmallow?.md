@@ -30,5 +30,6 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [PlanGrid](https://www.plangrid.com/)
 * [Planixs](http://www.planixs.com/)
 * [The Raiden Network](https://raiden.network/)
+* [VMWare](https://www.vmware.com/)
 * [Zenodo](https://www.zenodo.org/)
 * [Zhihu](https://www.zhihu.com/)
