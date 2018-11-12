@@ -18,6 +18,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [FloydHub](https://www.floydhub.com/)
 * [Gorgias](https://gorgias.io)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
+* [GrinDin](https://www.grindin.ru/)
 * [Indico](https://getindico.io/)
 * [Infobyte](http://www.infobytesec.com/)
 * [Invenio](https://inveniosoftware.org/)
@@ -33,4 +34,3 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [VMWare](https://www.vmware.com/)
 * [Zenodo](https://www.zenodo.org/)
 * [Zhihu](https://www.zhihu.com/)
-* [GrinDin](https://www.grindin.ru/)
