@@ -31,6 +31,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [PlanGrid](https://www.plangrid.com/)
 * [Planixs](http://www.planixs.com/)
 * [The Raiden Network](https://raiden.network/)
+* [Spotify](https://github.com/spotify) - Check out [Comet](https://github.com/spotify/comet), an alert distribution framework
 * [VMWare](https://www.vmware.com/)
 * [Zenodo](https://www.zenodo.org/)
 * [Zhihu](https://www.zhihu.com/)
