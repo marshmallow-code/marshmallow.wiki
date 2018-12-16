@@ -15,6 +15,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Ansible Galaxy](https://galaxy.ansible.com)
 * [ASI Data Science](https://www.asidatascience.com/)
 * [CERN Open Data Portal](http://opendata.cern.ch/)
+* [Etsy](https://www.etsy.com/) - Check out [boundary-layer](https://github.com/etsy/boundary-layer), a tool for declarative Airflow workflows
 * [FloydHub](https://www.floydhub.com/)
 * [Gorgias](https://gorgias.io)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
