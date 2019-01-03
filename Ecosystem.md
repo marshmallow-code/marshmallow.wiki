@@ -39,7 +39,7 @@
 
 - [marshmallow-code/marshmallow-jsonapi](https://github.com/marshmallow-code/marshmallow-jsonapi/) - JSON API 1.0 formatting
 - [marshmallow-code/apispec](https://github.com/marshmallow-code/apispec) - Pluggable Swagger spec generator with an extension for marshmallow
-- [sloria/webargs](https://github.com/sloria/webargs) - Request argument parsing built on top of marshmallow
+- [marshmallow-code/webargs](https://github.com/marshmallow-code/webargs) - Request argument parsing built on top of marshmallow
 - [podhmo/swagger-marshmallow-codegen](https://github.com/podhmo/swagger-marshmallow-codegen) - Generate marshmallow Schemas from swagger definition files
 - [prkumar/uplink](https://github.com/prkumar/uplink) - uplink has [built-in support for marshmallow](https://github.com/prkumar/uplink/tree/master/examples/marshmallow); set your schema as a method's return type, then uplink will automatically deserialize the response.
 
