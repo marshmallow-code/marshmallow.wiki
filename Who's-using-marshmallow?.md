@@ -22,6 +22,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [GrinDin](https://www.grindin.ru/)
 * [Indico](https://getindico.io/)
 * [Infobyte](http://www.infobytesec.com/)
+* [Intel AI](https://www.intel.ai/) - Check out [Nauta](https://github.com/IntelAI/nauta), a distributed computing environment for running deep learning model training experiments.
 * [Invenio](https://inveniosoftware.org/)
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
 * [NerdWallet](https://www.nerdwallet.com/)
