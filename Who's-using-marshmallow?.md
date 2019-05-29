@@ -20,6 +20,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Gorgias](https://gorgias.io)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
 * [GrinDin](https://www.grindin.ru/)
+* [Hypothesis](https://hypothes.is/)
 * [Indico](https://getindico.io/)
 * [Infobyte](http://www.infobytesec.com/)
 * [Intel AI](https://www.intel.ai/) - Check out [Nauta](https://github.com/IntelAI/nauta), a distributed computing environment for running deep learning model training experiments.
