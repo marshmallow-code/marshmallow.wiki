@@ -11,6 +11,7 @@
 - [marshmallow-code/marshmallow-oneofschema](https://github.com/marshmallow-code/marshmallow-oneofschema) - Multiplexes other schemas based on object type
 - [justanr/marshmallow-annotations](https://github.com/justanr/marshmallow-annotations) - Generate schemas from type annotations
 - [facultyai/marshmallow-dataframe](https://github.com/facultyai/marshmallow-dataframe) - Generate schemas for Pandas DataFrames
+- [adamboche/python-marshmallow-union](https://github.com/adamboche/python-marshmallow-union) - Union fields
 
 
 ## Forms
