@@ -3,6 +3,7 @@
 ## Data Classes
 
 - [lidatong/dataclasses-json](https://github.com/lidatong/dataclasses-json) - Autogenerate marshmallow schemas for Python [dataclasses](https://docs.python.org/3/library/dataclasses.html)
+- [adamboche/marshmallow-attrs](https://github.com/adamboche/marshmallow-attrs) - Marshmallow serialization for attrs classes
 
 ## Fields and Custom Schemas
 
