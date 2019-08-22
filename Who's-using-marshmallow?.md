@@ -33,10 +33,10 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Origin Protocol](https://www.originprotocol.com/en#)
 * [PlanGrid](https://www.plangrid.com/)
 * [Planixs](http://www.planixs.com/)
+* [PwC](https://www.pwc.com/)
 * [The Raiden Network](https://raiden.network/)
 * [Spotify](https://github.com/spotify) - Check out [Comet](https://github.com/spotify/comet), an alert distribution framework
 * [Tiqets](https://www.tiqets.com/)
 * [VMWare](https://www.vmware.com/)
 * [Zenodo](https://www.zenodo.org/)
 * [Zhihu](https://www.zhihu.com/)
-* [PwC](https://www.pwc.com/)
