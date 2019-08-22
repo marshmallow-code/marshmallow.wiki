@@ -39,3 +39,4 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [VMWare](https://www.vmware.com/)
 * [Zenodo](https://www.zenodo.org/)
 * [Zhihu](https://www.zhihu.com/)
+* [PwC](https://www.pwc.com/)
