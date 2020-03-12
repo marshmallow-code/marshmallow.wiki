@@ -28,7 +28,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
 * [NerdWallet](https://www.nerdwallet.com/)
 * [Netflix](http://www.netflix.com/)
-* [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-rest-api](https://github.com/Nobatek/flask-rest-api), a Flask extension for building APIs with marshmallow, webargs, and apispec
+* [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-smorest](https://github.com/marshmallow-code/flask-smorest), a Flask extension for building APIs with marshmallow, webargs, and apispec
 * [NSA Cybersecurity](https://github.com/nsacyber) - Check out the [WALKOFF](https://github.com/nsacyber/WALKOFF) automation framework
 * [Origin Protocol](https://www.originprotocol.com/en#)
 * [PlanGrid](https://www.plangrid.com/)
