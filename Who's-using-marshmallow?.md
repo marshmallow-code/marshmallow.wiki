@@ -33,6 +33,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Origin Protocol](https://www.originprotocol.com/en#)
 * [PlanGrid](https://www.plangrid.com/)
 * [Planixs](http://www.planixs.com/)
+* [Polyaxon](https://polyaxon.com/)
 * [PwC](https://www.pwc.com/)
 * [The Raiden Network](https://raiden.network/)
 * [TPA Stream](https://www.tpastream.com/) - Check out [marshmallow-jsonschema](https://github.com/fuhrysteve/marshmallow-jsonschema) & the new ReactJsonSchemaFormJSONSchema extension!
