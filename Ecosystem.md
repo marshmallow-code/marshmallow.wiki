@@ -4,6 +4,7 @@
 
 - [lidatong/dataclasses-json](https://github.com/lidatong/dataclasses-json) - Autogenerate marshmallow schemas for Python [dataclasses](https://docs.python.org/3/library/dataclasses.html)
 - [python-desert/desert](https://github.com/python-desert/desert) - Serialization for dataclasses and attrs classes
+- [lovasoa/marshmallow-dataclass](https://github.com/lovasoa/marshmallow_dataclass) - Automatic generation of marshmallow schemas from dataclasses
 
 ## Fields and Custom Schemas
 
