@@ -7,6 +7,11 @@
 - [lovasoa/marshmallow-dataclass](https://github.com/lovasoa/marshmallow_dataclass) - Automatic generation of marshmallow schemas from dataclasses
 - [smarie/marshmallow-pyfields](https://smarie.github.io/python-marshmallow-pyfields/) - Automatic generation of marshmallow schemas from [`pyfields`](https://smarie.github.io/python-pyfields/) classes
 
+## Factory Pattern
+
+- [devinaconley/py-object-factory](https://github.com/devinaconley/py-object-factory) - factory pattern for object creation, serialization, and polymorphism
+
+
 ## Fields and Custom Schemas
 
 - [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
