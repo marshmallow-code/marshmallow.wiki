@@ -14,6 +14,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [AHEAD](https://www.thinkahead.com)
 * [Ansible Galaxy](https://galaxy.ansible.com)
 * [ASI Data Science](https://www.asidatascience.com/)
+* [AWS](https://aws.amazon.com/) - Check out [aws-parallelcluster](https://github.com/aws/aws-parallelcluster), a tool for deploying High Performance Computing (HPC) clusters in AWS
 * [CERN Open Data Portal](http://opendata.cern.ch/)
 * [Cisco](https://www.cisco.com/) - Check out [mindmeld](https://github.com/cisco/mindmeld)
 * [Etsy](https://www.etsy.com/) - Check out [boundary-layer](https://github.com/etsy/boundary-layer), a tool for declarative Airflow workflows
