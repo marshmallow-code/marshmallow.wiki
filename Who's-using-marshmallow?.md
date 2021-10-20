@@ -10,6 +10,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 
 ## Companies using marshmallow
 
+* [4Catalyzer](https://www.4catalyzer.com/) - Check out [Flask-RESTy](https://github.com/4Catalyzer/flask-resty/), a framework built upon Flask, SQLAlchemy, and marshmallow
 * [18F](https://18f.gsa.gov/)
 * [AHEAD](https://www.thinkahead.com)
 * [Ansible Galaxy](https://galaxy.ansible.com)
@@ -32,7 +33,6 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [NerdWallet](https://www.nerdwallet.com/)
 * [Netflix](http://www.netflix.com/) - Check out [consoleme](https://github.com/Netflix/consoleme), a web service for managing AWS IAM permissions and credentials
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-smorest](https://github.com/marshmallow-code/flask-smorest), a Flask extension for building APIs with marshmallow, webargs, and apispec
-* [NSA Cybersecurity](https://github.com/nsacyber) - Check out the [WALKOFF](https://github.com/nsacyber/WALKOFF) automation framework
 * [Origin Protocol](https://www.originprotocol.com/en#)
 * [PlanGrid](https://www.plangrid.com/)
 * [Planixs](http://www.planixs.com/)
