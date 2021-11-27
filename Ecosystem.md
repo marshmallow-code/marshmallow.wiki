@@ -57,7 +57,7 @@
 
 ## JSON Schema
 
-- [fuhrysteve/marshmallow-jsonschema](https://github.com/fuhrysteve/marshmallow-jsonschema) - Translates marshmallow schemas into JSON Schema Draft v4 compliant JSON Schema.
+- [fuhrysteve/marshmallow-jsonschema](https://github.com/fuhrysteve/marshmallow-jsonschema) - Translates marshmallow schemas into JSON Schema Draft v7 compliant JSON Schema.
 
 ## Recipes
 
