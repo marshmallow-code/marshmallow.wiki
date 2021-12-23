@@ -38,7 +38,7 @@
 - [plangrid/flask-rebar](https://github.com/plangrid/flask-rebar) - Flask extension that uses marshmallow for validation/marshaling and autogenerates Swagger/documentation.
 - [Nobatek/flask-rest-api](https://github.com/Nobatek/flask-rest-api) - REST API framework built upon marshmallow, webargs, and apispec.
 - [ergo/pyramid_apispec](https://github.com/ergo/pyramid_apispec) - Validate Pyramid REST API's with marshmallow and generate OpenAPI documentation from the schemas.
-- [flask-pro/flask-first](https://github.com/flask-pro/flask-first) - Flask extension for using "specification first" principle via OpenAPI specification. Automatically generate Marshmallow schemas to validate and serialize a request from OpenAPI schemas.
+- [flask-pro/flask-first](https://github.com/flask-pro/flask-first) - Flask extension for using "specification first" principle via OpenAPI specification. Automatically generating Marshmallow schemas to validate and serialize a request from OpenAPI schemas.
 
 ## ORM Integration
 
