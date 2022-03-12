@@ -15,7 +15,9 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [AHEAD](https://www.thinkahead.com)
 * [Ansible Galaxy](https://galaxy.ansible.com)
 * [ASI Data Science](https://www.asidatascience.com/)
-* [AWS](https://aws.amazon.com/) - Check out [aws-parallelcluster](https://github.com/aws/aws-parallelcluster), a tool for deploying High Performance Computing (HPC) clusters in AWS
+* [AWS](https://aws.amazon.com/)
+  * [aws-parallelcluster](https://github.com/aws/aws-parallelcluster) - A tool for deploying High Performance Computing (HPC) clusters in AWS
+  * [aws-ddk](https://github.com/awslabs/aws-ddk) - An open source development framework to help you build data workflows and modern data architecture on AWS
 * [CERN Open Data Portal](http://opendata.cern.ch/)
 * [Cisco](https://www.cisco.com/) - Check out [mindmeld](https://github.com/cisco/mindmeld)
 * [Etsy](https://www.etsy.com/) - Check out [boundary-layer](https://github.com/etsy/boundary-layer), a tool for declarative Airflow workflows
@@ -29,6 +31,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Infobyte](http://www.infobytesec.com/)
 * [Intel AI](https://www.intel.ai/) - Check out [Nauta](https://github.com/IntelAI/nauta), a distributed computing environment for running deep learning model training experiments.
 * [Invenio](https://inveniosoftware.org/)
+* [Ludwig](https://github.com/ludwig-ai/ludwig) - Data-centric declarative deep learning framework 
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
 * [NerdWallet](https://www.nerdwallet.com/)
 * [Netflix](http://www.netflix.com/) - Check out [consoleme](https://github.com/Netflix/consoleme), a web service for managing AWS IAM permissions and credentials
