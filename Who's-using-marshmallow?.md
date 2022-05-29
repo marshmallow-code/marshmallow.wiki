@@ -44,7 +44,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [PwC](https://www.pwc.com/)
 * [The Raiden Network](https://raiden.network/)
 * [TPA Stream](https://www.tpastream.com/) - Check out [marshmallow-jsonschema](https://github.com/fuhrysteve/marshmallow-jsonschema) & the new ReactJsonSchemaFormJSONSchema extension!
-* [Spotify](https://github.com/spotify) - Check out [Comet](https://github.com/spotify/comet), an alert distribution framework
+* [Spotify](https://github.com/spotify) - Check out [NFGrapher](https://github.com/spotify/NFGrapher) and [Comet](https://github.com/spotify/comet).
 * [Tiqets](https://www.tiqets.com/)
 * [VMWare](https://www.vmware.com/)
 * [Zenodo](https://www.zenodo.org/)
