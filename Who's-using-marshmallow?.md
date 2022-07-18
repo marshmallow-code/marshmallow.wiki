@@ -20,6 +20,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
   * [aws-ddk](https://github.com/awslabs/aws-ddk) - An open source development framework to help you build data workflows and modern data architecture on AWS
 * [CERN Open Data Portal](http://opendata.cern.ch/)
 * [Cisco](https://www.cisco.com/) - Check out [mindmeld](https://github.com/cisco/mindmeld)
+* [Douban](https://www.douban.com/)
 * [Etsy](https://www.etsy.com/) - Check out [boundary-layer](https://github.com/etsy/boundary-layer), a tool for declarative Airflow workflows
 * [FloydHub](https://www.floydhub.com/)
 * [FreshBooks](https://www.freshbooks.com/)
