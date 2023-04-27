@@ -17,6 +17,7 @@
 - [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
 - [marshmallow-polyfield](https://github.com/Bachmann1234/marshmallow-polyfield) - Polymorphic field
 - [marshmallow-code/marshmallow-oneofschema](https://github.com/marshmallow-code/marshmallow-oneofschema) - Multiplexes other schemas based on object type
+- [daniil-berg/marshmallow-generic](https://github.com/daniil-berg/marshmallow-generic) - Generic schema with full typing support and minimal boilerplate
 - [justanr/marshmallow-annotations](https://github.com/justanr/marshmallow-annotations) - Generate schemas from type annotations
 - [facultyai/marshmallow-dataframe](https://github.com/facultyai/marshmallow-dataframe) - Generate schemas for Pandas DataFrames
 - [adamboche/python-marshmallow-union](https://github.com/adamboche/python-marshmallow-union) - Union fields
