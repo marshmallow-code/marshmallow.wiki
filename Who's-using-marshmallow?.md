@@ -37,6 +37,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Ludwig](https://github.com/ludwig-ai/ludwig) - Data-centric declarative deep learning framework 
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
 * [Microsoft](https://docs.microsoft.com/en-us/azure/) - The official [Azure Python SDK](https://github.com/Azure/azure-sdk-for-python) uses marshmallow internally.
+* [Morgan Stanley](https://morganstanley.com/) - Check out [testplan](https://github.com/morganstanley/testplan), a multi-testing framework.
 * [NerdWallet](https://www.nerdwallet.com/)
 * [Netflix](http://www.netflix.com/) - Check out [consoleme](https://github.com/Netflix/consoleme), a web service for managing AWS IAM permissions and credentials
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-smorest](https://github.com/marshmallow-code/flask-smorest), a Flask extension for building APIs with marshmallow, webargs, and apispec
