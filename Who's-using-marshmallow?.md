@@ -28,6 +28,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Gorgias](https://gorgias.io)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
 * [GrinDin](https://www.grindin.ru/)
+* [Griptape](https://github.com/griptape-ai/griptape) - Python framework for AI workflows and pipelines with chain of thought reasoning, external tools, and memory.
 * [Hypothesis](https://hypothes.is/)
 * [Indico](https://getindico.io/)
 * [Infobyte](http://www.infobytesec.com/)
