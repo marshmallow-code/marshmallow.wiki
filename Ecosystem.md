@@ -22,6 +22,7 @@
 - [facultyai/marshmallow-dataframe](https://github.com/facultyai/marshmallow-dataframe) - Generate schemas for Pandas DataFrames
 - [adamboche/python-marshmallow-union](https://github.com/adamboche/python-marshmallow-union) - Union fields
 - [and-semakin/marshmallow-toplevel](https://github.com/and-semakin/marshmallow-toplevel) - Load & validate top-level lists
+- [szymansd/marshmallow-always-list-field](https://github.com/szymansd/marshmallow-always-list-field) - Converts field values to list
 
 
 ## Forms
