@@ -23,6 +23,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [Descartes Underwriting](https://www.descartesunderwriting.com/)
 * [Douban](https://www.douban.com/)
 * [Etsy](https://www.etsy.com/) - Check out [boundary-layer](https://github.com/etsy/boundary-layer), a tool for declarative Airflow workflows
+* [FlowMinder](https://www.flowminder.org/) - Check out [FlowKit](https://github.com/Flowminder/FlowKit) 
 * [FloydHub](https://www.floydhub.com/)
 * [FreshBooks](https://www.freshbooks.com/)
 * [Gorgias](https://gorgias.io)
