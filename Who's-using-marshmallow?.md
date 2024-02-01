@@ -31,6 +31,7 @@ Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
 * [GrinDin](https://www.grindin.ru/)
 * [Griptape](https://github.com/griptape-ai/griptape) - Python framework for AI workflows and pipelines with chain of thought reasoning, external tools, and memory.
 * [Hypothesis](https://hypothes.is/)
+* [IBM](https://www.ibm.com/products/databand) - See [DBND](https://github.com/databand-ai/dbnd), an open source framework for building and tracking data pipelines.
 * [Indico](https://getindico.io/)
 * [Infobyte](http://www.infobytesec.com/)
 * [Intel AI](https://www.intel.ai/) - Check out [Nauta](https://github.com/IntelAI/nauta), a distributed computing environment for running deep learning model training experiments.
