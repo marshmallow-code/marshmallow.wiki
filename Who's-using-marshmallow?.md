@@ -2,10 +2,6 @@ Is your company or organization using marshmallow? Add it here:
 
 ## Sponsors
 
-[![Gorgias](https://opencollective.com/marshmallow/sponsor/0/avatar.svg)](https://gorgias.io)
-
-Thanks to [Gorgias](https://gorgias.io/) for sponsoring marshmallow.
-
 [*Become a sponsor*](https://opencollective.com/marshmallow)
 
 ## Companies using marshmallow
