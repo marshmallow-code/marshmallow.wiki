@@ -2,6 +2,12 @@ Is your company or organization using marshmallow? Add it here:
 
 ## Sponsors
 
+marshmallow is sponsored by [Route4Me](https://route4me.com).
+
+<a href="https://route4me.com">
+  <img width="100" src="https://github.com/user-attachments/assets/224c9a94-0858-45a6-8b06-05ebacdbbf00" alt="Route Planner">
+<a/>
+
 [*Become a sponsor*](https://opencollective.com/marshmallow)
 
 ## Companies using marshmallow
