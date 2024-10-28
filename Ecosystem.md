@@ -14,7 +14,7 @@
 
 ## Fields and Custom Schemas
 
-- [justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field
+- ~~[justanr/marshmallow_enum](https://github.com/justanr/marshmallow_enum) - Enum field~~ deprecated as [enums are now supported by Marshmallow 3.18.0](https://github.com/justanr/marshmallow_enum/issues/51)
 - [marshmallow-polyfield](https://github.com/Bachmann1234/marshmallow-polyfield) - Polymorphic field
 - [marshmallow-code/marshmallow-oneofschema](https://github.com/marshmallow-code/marshmallow-oneofschema) - Multiplexes other schemas based on object type
 - [daniil-berg/marshmallow-generic](https://github.com/daniil-berg/marshmallow-generic) - Generic schema with full typing support and minimal boilerplate
