@@ -34,6 +34,7 @@
 - [marshmallow-code/flask-marshmallow](https://github.com/marshmallow-code/flask-marshmallow) - Flask integration
 - [marshmallow-code/flask-smorest](https://github.com/marshmallow-code/flask-smorest) - DB agnostic framework to build auto-documented REST APIs with Flask and marshmallow 
 - [marshmallow-code/django-rest-marshmallow](https://github.com/marshmallow-code/django-rest-marshmallow) - Integration with Django REST Framework
+- [apiflask/apiflask](https://github.com/apiflask/apiflask) - Lightweight Python web API framework based on Flask and marshmallow-code projects
 - [hug](https://github.com/timothycrosley/hug) - hug has built-in support for marshmallow schemas and types. Simply pass in the marshmallow object as a type annotation and hug will enforce it.
 - [4Catalyzer/flask-resty](https://github.com/4Catalyzer/flask-resty) - Building blocks for REST APIs for Flask.
 - [morepath/more.marshmallow](https://github.com/morepath/more.marshmallow) - marshmallow schema (de)serialization for Morepath
