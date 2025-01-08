@@ -43,7 +43,7 @@ marshmallow is sponsored by [Route4Me](https://route4me.com).
 * [Microsoft](https://docs.microsoft.com/en-us/azure/) - The official [Azure Python SDK](https://github.com/Azure/azure-sdk-for-python) uses marshmallow internally.
 * [Morgan Stanley](https://morganstanley.com/) - Check out [testplan](https://github.com/morganstanley/testplan), a multi-testing framework.
 * [NerdWallet](https://www.nerdwallet.com/)
-* [Netflix](http://www.netflix.com/) - Check out [consoleme](https://github.com/Netflix/consoleme), a web service for managing AWS IAM permissions and credentials
+* [Netflix](http://www.netflix.com/) - Check out [lemur](https://github.com/netflix/lemur) and [consoleme](https://github.com/Netflix/consoleme)
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-smorest](https://github.com/marshmallow-code/flask-smorest), a Flask extension for building APIs with marshmallow, webargs, and apispec
 * [Origin Protocol](https://www.originprotocol.com/en#)
 * [PlanGrid](https://www.plangrid.com/)
