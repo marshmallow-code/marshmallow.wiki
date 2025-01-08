@@ -24,11 +24,13 @@ marshmallow is sponsored by [Route4Me](https://route4me.com).
 * [Cisco](https://www.cisco.com/) - Check out [mindmeld](https://github.com/cisco/mindmeld)
 * [Descartes Underwriting](https://www.descartesunderwriting.com/)
 * [Douban](https://www.douban.com/)
+* [Elastic](https://www.elastic.co/) - See [detection-rules](https://github.com/elastic/detection-rules)
 * [Etsy](https://www.etsy.com/) - Check out [boundary-layer](https://github.com/etsy/boundary-layer), a tool for declarative Airflow workflows
 * [FlowMinder](https://www.flowminder.org/) - Check out [FlowKit](https://github.com/Flowminder/FlowKit) 
 * [FloydHub](https://www.floydhub.com/)
 * [FreshBooks](https://www.freshbooks.com/)
 * [Gorgias](https://gorgias.io)
+* [Google](https://google.com) - Check out [dwh-migration-tools](https://github.com/google/dwh-migration-tools)
 * [GOV.UK Notify](https://www.notifications.service.gov.uk/documentation)
 * [GrinDin](https://www.grindin.ru/)
 * [Griptape](https://github.com/griptape-ai/griptape) - Python framework for AI workflows and pipelines with chain of thought reasoning, external tools, and memory.
@@ -42,6 +44,7 @@ marshmallow is sponsored by [Route4Me](https://route4me.com).
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
 * [Microsoft](https://docs.microsoft.com/en-us/azure/) - The official [Azure Python SDK](https://github.com/Azure/azure-sdk-for-python) uses marshmallow internally.
 * [Morgan Stanley](https://morganstanley.com/) - Check out [testplan](https://github.com/morganstanley/testplan), a multi-testing framework.
+* [Mozilla](https://www.mozilla.org/) - Check out [bugbug](https://github.com/mozilla/bugbug), 
 * [NerdWallet](https://www.nerdwallet.com/)
 * [Netflix](http://www.netflix.com/) - Check out [lemur](https://github.com/netflix/lemur) and [consoleme](https://github.com/Netflix/consoleme)
 * [Nobatek](https://www.nobatek.inef4.com/) - Check out [flask-smorest](https://github.com/marshmallow-code/flask-smorest), a Flask extension for building APIs with marshmallow, webargs, and apispec
