@@ -42,7 +42,7 @@ marshmallow is sponsored by [Route4Me](https://route4me.com).
 * [Invenio](https://inveniosoftware.org/)
 * [Ludwig](https://github.com/ludwig-ai/ludwig) - Data-centric declarative deep learning framework 
 * [Lyft](https://www.lyft.com/) - Check out [toasted-marshmallow](https://github.com/lyft/toasted-marshmallow), a modified version of marshmallow built for performance
-* [Microsoft](https://docs.microsoft.com/en-us/azure/) - The official [Azure Python SDK](https://github.com/Azure/azure-sdk-for-python) uses marshmallow internally.
+* [Microsoft](https://docs.microsoft.com/en-us/azure/) - See [promptflow](https://github.com/search?q=repo%3Amicrosoft%2Fpromptflow%20marshmallow&type=code). Also, the official [Azure Python SDK](https://github.com/Azure/azure-sdk-for-python) uses marshmallow internally. 
 * [Morgan Stanley](https://morganstanley.com/) - Check out [testplan](https://github.com/morganstanley/testplan), a multi-testing framework.
 * [Mozilla](https://www.mozilla.org/) - Check out [bugbug](https://github.com/mozilla/bugbug), 
 * [NerdWallet](https://www.nerdwallet.com/)
