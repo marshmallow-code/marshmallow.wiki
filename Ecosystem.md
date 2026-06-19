@@ -63,6 +63,10 @@
 
 - [fuhrysteve/marshmallow-jsonschema](https://github.com/fuhrysteve/marshmallow-jsonschema) - Translates marshmallow schemas into JSON Schema Draft v7 compliant JSON Schema.
 
+## Performance
+
+  - [AstekGroup/pulse-marshmallow](https://github.com/AstekGroup/pulse-marshmallow) - Optional Rust/PyO3 accelerator for `Schema.dump`/`load` — drop-in `Schema` subclass with pure-Python fallback
+
 ## Recipes
 
 - [Dowwie/marshmallow_recipes](https://github.com/Dowwie/marshmallow_recipes) - Useful recipes
